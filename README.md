@@ -1,7 +1,7 @@
 # Smart Sales Prediction & Data Quality Analyzer
 
 Full Name: Saurabh Borse
-Email: your_email_here
+Email: sbborse05@gmail.com
 College: G H Raisoni College of Engineering and Management
 Skill Track: AI & Machine Learning
 
