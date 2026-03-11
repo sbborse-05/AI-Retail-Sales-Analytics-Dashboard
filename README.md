@@ -36,4 +36,4 @@ pip install -r requirements.txt
 
 Run the program:
 
-python main.py
+streamlit run app.py
